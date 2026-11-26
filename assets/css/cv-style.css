@@ -97,16 +97,23 @@
   margin-bottom: 0.5rem;
 }
 
-.cv-item-summary {
+/* The template emits cv-item-detail and cv-highlights; these rules were
+   written for cv-item-summary and cv-item-highlights, so every detail line
+   and bullet list on the page has been rendering unstyled. Match both
+   spellings rather than renaming one side and breaking the other. */
+.cv-item-summary,
+.cv-item-detail {
   margin-bottom: 0.5rem;
 }
 
-.cv-item-highlights {
+.cv-item-highlights,
+.cv-highlights {
   margin-top: 0.5rem;
   padding-left: 1.5rem;
 }
 
-.cv-item-highlights li {
+.cv-item-highlights li,
+.cv-highlights li {
   margin-bottom: 0.25rem;
 }
 
@@ -232,4 +239,11 @@
     border: 1px solid #ccc;
     background-color: transparent;
   }
+}
+
+/* Lead line under a section heading, such as the funding total. */
+.cv-section-note {
+  margin: 0 0 1rem;
+  font-size: 0.9em;
+  opacity: 0.85;
 }

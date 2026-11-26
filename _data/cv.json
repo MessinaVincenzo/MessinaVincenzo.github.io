@@ -31,29 +31,41 @@
       }
     ]
   },
-
   "work": [
     {
       "company": "Technical University of Munich (TUM)",
-      "position": "Research Associate",
+      "position": "Research Associate, Chair of Spacecraft Systems",
       "location": "Munich, Germany",
       "startDate": "09/2022",
       "endDate": "Present",
       "summary": "",
       "highlights": [
-        "Conducting research to develop novel algorithms and methodologies for optimizing the operations and coordination of a decentralized federation of autonomous satellites, enabling them to achieve collective objectives while maintaining independent operation, with consideration of the limited computational capabilities and resources available on board.",
-        "Teaching theoretical and practical courses across space engineering and systems engineering, and supervising master's and bachelor's theses.",
-        "Identifying research funding calls, writing proposals, publishing papers, presenting at conferences, and writing a PhD thesis dissertation."
+        "Research on decentralized coordination and task allocation for satellite constellations under limited onboard computation, power and link budget.",
+        "Co-author of winning funding proposals; supervisor of 18 student theses and 2 engineering projects; instructor in 6 courses."
       ]
     },
     {
       "company": "Technical University of Munich (TUM) Asia",
-      "position": "Lecturer of Space Mission Design",
+      "position": "Lecturer, Space Mission Design",
       "location": "Singapore",
       "startDate": "09/2026",
       "endDate": "",
-      "summary": "Lecturer for the Space Mission Design course delivered at TUM Asia.",
-      "highlights": []
+      "summary": "",
+      "highlights": [
+        "Two-week course, with exercises on a data-centre constellation and a wildfire-monitoring constellation."
+      ]
+    },
+    {
+      "company": "Arizona State University (ASU)",
+      "position": "Visiting Scholar, Ira A. Fulton Schools of Engineering",
+      "location": "Tempe, Arizona, USA",
+      "startDate": "08/2025",
+      "endDate": "12/2025",
+      "summary": "",
+      "highlights": [
+        "Decentralized task allocation in NASA TAT-C; OSSE collaboration with NASA JPL for monsoon monitoring.",
+        "Host: Prof. Paul T. Grogan."
+      ]
     },
     {
       "company": "University of Southampton",
@@ -63,30 +75,17 @@
       "endDate": "05/2022",
       "summary": "",
       "highlights": [
-        "Design, manufacturing and testing of a 50N hybrid thruster using High-Test Peroxide as oxidizer and paraffin or high-density polyethylene as fuel."
+        "Design, manufacturing and testing of a 50 N hybrid thruster, with high-test peroxide as oxidizer and paraffin or high-density polyethylene as fuel."
       ]
     }
   ],
-
   "education": [
-    {
-      "institution": "Arizona State University (ASU)",
-      "area": "Visiting Scholar, Ira A. Fulton Schools of Engineering",
-      "studyType": "Visiting Scholar",
-      "startDate": "08/2025",
-      "endDate": "12/2025",
-      "gpa": null,
-      "courses": [
-        "Research on Distributed Satellite Systems for Monsoon Monitoring",
-        "Advisor: Dr. Paul Grogan"
-      ]
-    },
     {
       "institution": "Technical University of Munich (TUM)",
       "area": "PhD in Aerospace and Geodesy, Chair of Spacecraft Systems",
       "studyType": "PhD",
       "startDate": "09/2022",
-      "endDate": "Present",
+      "endDate": "06/2027 (expected)",
       "gpa": null,
       "courses": [
         "Thesis (working title): “Collaborative Satellite Network: A cooperative method for optimizing decentralized satellite operations”",
@@ -126,27 +125,60 @@
       ]
     }
   ],
-
   "skills": [
     {
-      "name": "Programming, Design and Analysis",
+      "name": "Software and analysis",
       "level": "",
       "keywords": [
-        "Python", "MATLAB", "C", "SolidWorks", "Simulink", "STK", "GMAT",
-        "LabView", "NASA CEARUN", "ESA MASTER", "ESA DRAMA"
+        "Python",
+        "MATLAB",
+        "Simulink",
+        "C",
+        "STK",
+        "GMAT",
+        "SolidWorks",
+        "LabVIEW",
+        "ESA MASTER",
+        "ESA DRAMA",
+        "NASA CEA",
+        "DawnDusk Satellite Simulator"
+      ]
+    },
+    {
+      "name": "Hardware",
+      "level": "",
+      "keywords": [
+        "CubeSat ADCS design",
+        "Thermal subsystem design",
+        "Propulsion test campaigns"
       ]
     }
   ],
-
   "languages": [
-    { "language": "Italian", "fluency": "Native" },
-    { "language": "Sicilian", "fluency": "Native" },
-    { "language": "English", "fluency": "C1" },
-    { "language": "Spanish", "fluency": "B2" },
-    { "language": "German", "fluency": "B1" }
+    {
+      "language": "Italian",
+      "fluency": "Native"
+    },
+    {
+      "language": "English",
+      "fluency": "Fluent · teaching and research language"
+    },
+    {
+      "language": "Spanish",
+      "fluency": "B2"
+    },
+    {
+      "language": "German",
+      "fluency": "B1"
+    }
   ],
-
   "awards": [
+    {
+      "title": "Performance Award for outstanding achievements (Leistungsprämie)",
+      "date": "2025",
+      "awarder": "President of the Technical University of Munich",
+      "summary": "Granted on the proposal of my supervisor."
+    },
     {
       "title": "Project Management Championship Italy 2021, Winning Team",
       "date": "2021",
@@ -160,7 +192,6 @@
       "summary": ""
     }
   ],
-
   "certificates": [
     {
       "name": "ESA Academy's Online Space Debris Training Course 2021",
@@ -173,18 +204,31 @@
       "issuer": "IPMA Italy"
     }
   ],
-
   "volunteer": [
     {
+      "organization": "Space Day München",
+      "position": "Talk on distributed satellite systems and the EventSat mission",
+      "startDate": "04/2026",
+      "endDate": "",
+      "summary": ""
+    },
+    {
+      "organization": "Coffee Space and Space Aperitivo, TUM",
+      "position": "Co-founder",
+      "startDate": "",
+      "endDate": "",
+      "summary": "Regular social and research-sharing meetings for researchers and doctoral candidates."
+    },
+    {
       "organization": "Space Day 2025",
-      "position": "Supporting Team",
+      "position": "Organizing support team",
       "startDate": "2025",
       "endDate": "",
       "summary": ""
     },
     {
       "organization": "Space Day 2024",
-      "position": "Supporting Team",
+      "position": "Organizing support team",
       "startDate": "2024",
       "endDate": "",
       "summary": ""
@@ -197,13 +241,13 @@
       "summary": ""
     }
   ],
-
   "service": [
     {
-      "role": "Vice-Chair for Scientific and Technical Activities",
-      "organization": "5th Symposium on Space Educational Activities (SSEA 2026)",
-      "date": "",
-      "url": "https://ssea.space/"
+      "role": "Vice Chair for Technical and Scientific Activities",
+      "organization": "5th Symposium on Space Educational Activities (SSEA 2026), co-organized by ESA and TUM",
+      "date": "2026",
+      "url": "https://ssea.space/",
+      "summary": "Session topics, review criteria, session chair, program organizer."
     }
   ],
   "reviewing": [
@@ -237,5 +281,53 @@
   "teaching": [],
   "portfolio": [],
   "interests": [],
-  "references": []
+  "references": [
+    {
+      "name": "Prof. Dr. Alessandro Golkar",
+      "reference": "Chair of Spacecraft Systems, Technical University of Munich"
+    },
+    {
+      "name": "Prof. Paul T. Grogan",
+      "reference": "School of Computing & Augmented Intelligence, Arizona State University"
+    },
+    {
+      "name": "Prof. Dr. Gisela Detrell",
+      "reference": "Human Spaceflight Technology, Technical University of Munich"
+    }
+  ],
+  "grants": [
+    {
+      "title": "AutOps",
+      "funder": "Bavarian State Government, Bayerisches Raumfahrt-Forschungsprogramm",
+      "date": "2023 – 2027",
+      "amount": "over €600k",
+      "summary": "Co-wrote the technical work packages and the administrative parts."
+    },
+    {
+      "title": "EventVision",
+      "funder": "Federal Ministry for Economic Affairs and Climate Action (BMWK), through the German Aerospace Center (DLR), grant no. 50LZ2402",
+      "date": "2023 – 2027",
+      "amount": "over €500k",
+      "summary": "Co-wrote the technical work packages and the administrative parts."
+    },
+    {
+      "title": "EventSat launch opportunity",
+      "funder": "European Commission, In-Orbit Demonstration and Validation (IOD/IOV)",
+      "date": "2027",
+      "amount": "",
+      "summary": "Launch grant for the EventSat 6U CubeSat, launch planned Q2 2027. Contributed to proposal writing."
+    }
+  ],
+  "grantsSummary": "Contributed to three successful proposals, with combined project funding over €1 million.",
+  "missions": [
+    {
+      "name": "EventSat 6U CubeSat",
+      "organization": "Chair of Spacecraft Systems, TUM",
+      "date": "2023 – Present",
+      "highlights": [
+        "Flight mission demonstrating neuromorphic event cameras for space object detection in low Earth orbit; launch planned Q2 2027.",
+        "Design lead for the attitude determination and control (ADCS) and thermal control subsystems; support to project management."
+      ]
+    }
+  ]
 }

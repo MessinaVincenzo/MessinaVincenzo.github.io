@@ -88,7 +88,7 @@
   {% if cv.work.size > 0 %}
   <!-- Work Experience -->
   <div class="cv-section">
-    <h2>Work Experience</h2>
+    <h2>Appointments</h2>
     <ul class="cv-list">
       {% for work in cv.work %}
       <li class="cv-item">
@@ -115,6 +115,61 @@
   </div>
   {% endif %}
   
+  {% if cv.missions.size > 0 %}
+  <!-- Flight Missions -->
+  <div class="cv-section">
+    <h2>Flight Missions</h2>
+    <ul class="cv-list">
+      {% for m in cv.missions %}
+      <li class="cv-item">
+        <div class="cv-item-header">
+          <div class="cv-item-title">{{ m.name }}</div>
+          <div class="cv-item-date">{{ m.date }}</div>
+        </div>
+        <div class="cv-item-content">
+          {% if m.organization != blank %}
+          <div class="cv-item-subtitle">{{ m.organization }}</div>
+          {% endif %}
+          {% if m.highlights.size > 0 %}
+          <ul class="cv-highlights">
+            {% for highlight in m.highlights %}
+            <li>{{ highlight }}</li>
+            {% endfor %}
+          </ul>
+          {% endif %}
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endif %}
+
+  {% if cv.grants.size > 0 %}
+  <!-- Grants and Funding -->
+  <div class="cv-section">
+    <h2>Grants and Funding</h2>
+    {% if cv.grantsSummary != blank %}
+    <p class="cv-section-note">{{ cv.grantsSummary }}</p>
+    {% endif %}
+    <ul class="cv-list">
+      {% for g in cv.grants %}
+      <li class="cv-item">
+        <div class="cv-item-header">
+          <div class="cv-item-title">{{ g.title }}</div>
+          <div class="cv-item-date">{{ g.date }}</div>
+        </div>
+        <div class="cv-item-content">
+          <div class="cv-item-subtitle">{{ g.funder }}{% if g.amount != blank %} &middot; {{ g.amount }}{% endif %}</div>
+          {% if g.summary != blank %}
+          <div class="cv-item-detail">{{ g.summary }}</div>
+          {% endif %}
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endif %}
+
   {% if cv.skills.size > 0 %}
   <!-- Skills -->
   <div class="cv-section">
