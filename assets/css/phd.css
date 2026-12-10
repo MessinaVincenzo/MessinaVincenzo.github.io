@@ -1,0 +1,106 @@
+/* ==========================================================================
+   Private research notebook (/phd/...). Loaded after preprint.css and built
+   from the same tokens, so it follows the site's light and dark themes.
+   Source of truth: website/thesis/phd.css in the research repository.
+   ========================================================================== */
+
+/* ---------- section navigation (top and bottom of every page) ---------- */
+.pc .phd-nav {
+  display: flex; flex-wrap: wrap; gap: 0.35em; margin: 0 0 1.4em;
+  padding-bottom: 1em; border-bottom: 1px solid var(--line);
+}
+.pc .phd-nav a {
+  display: inline-block; padding: 0.22em 0.7em; font-size: 0.76em; text-decoration: none;
+  border: 1px solid var(--rich-chip-border); border-radius: 999px;
+  background: var(--rich-chip-bg); color: var(--rich-chip-fg);
+}
+.pc .phd-nav a:hover { border-color: var(--space-accent); color: var(--space-accent); }
+.pc .phd-nav a.on { background: var(--space-accent); border-color: var(--space-accent); color: #fff; }
+.pc .phd-foot { margin-top: 2.4em; padding-top: 1em; border-top: 1px solid var(--line); }
+.pc .phd-foot .phd-nav { border: 0; margin: 0; padding: 0; }
+
+/* ---------- page header ---------- */
+.pc .phd-kicker {
+  font-family: var(--mono); font-size: 0.7em; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--space-accent-2); margin: 0 0 0.3em;
+}
+.pc .phd-lede { font-size: 1.05em; margin: 0.2em 0 0.6em; }
+.pc .phd-meta { color: var(--muted); font-size: 0.82em; }
+
+/* ---------- status pills ---------- */
+.pc .pill {
+  display: inline-block; padding: 0.05em 0.6em; border-radius: 999px; font-family: var(--mono);
+  font-size: 0.68em; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;
+  vertical-align: 0.12em; border: 1px solid currentColor;
+}
+.pc .pill.done { color: var(--c2); }
+.pc .pill.active { color: var(--space-accent); }
+.pc .pill.open { color: var(--amber); }
+.pc .pill.dropped { color: var(--red); }
+.pc .pill.idea { color: var(--muted); }
+
+/* ---------- block cards that link to sub-pages ---------- */
+.pc a.card { display: block; text-decoration: none; color: inherit; }
+.pc a.card h3 { margin: 0 0 0.3em; font-size: 1em; color: var(--space-accent); }
+.pc a.card p { margin: 0; font-size: 0.84em; color: var(--muted); line-height: 1.55; }
+.pc a.card .pill { margin-bottom: 0.5em; }
+
+/* ---------- chapter map ---------- */
+.pc .chapters { counter-reset: ch; list-style: none; padding: 0; margin: 1em 0; }
+.pc .chapters li {
+  counter-increment: ch; position: relative; padding: 0.55em 0 0.55em 2.6em;
+  border-bottom: 1px solid var(--line); font-size: 0.9em;
+}
+.pc .chapters li::before {
+  content: counter(ch); position: absolute; left: 0; top: 0.55em; width: 1.8em; height: 1.8em;
+  display: grid; place-items: center; border-radius: 50%; font-family: var(--mono); font-size: 0.78em;
+  background: var(--rich-chip-bg); border: 1px solid var(--rich-chip-border); color: var(--rich-chip-fg);
+}
+.pc .chapters li b { display: block; }
+.pc .chapters li span { color: var(--muted); font-size: 0.9em; }
+
+/* ---------- lab notebook ---------- */
+.pc .phd-log { margin: 1em 0; }
+.pc .entry {
+  position: relative; margin: 0 0 1.1em; padding: 0.85em 1.05em 0.6em;
+  border: 1px solid var(--line); border-left: 3px solid var(--space-accent); border-radius: 0 10px 10px 0;
+  background: var(--panel); box-shadow: var(--space-card-shadow);
+}
+.pc .entry[data-kind="simulation"] { border-left-color: var(--teal); }
+.pc .entry[data-kind="analysis"]   { border-left-color: var(--space-accent-2); }
+.pc .entry[data-kind="fix"]        { border-left-color: var(--amber); }
+.pc .entry[data-kind="decision"]   { border-left-color: var(--c2); }
+.pc .entry[data-kind="writing"]    { border-left-color: var(--muted); }
+.pc .entry[data-kind="withdrawn"]  { border-left-color: var(--red); }
+.pc .entry .when {
+  font-family: var(--mono); font-size: 0.72em; letter-spacing: 0.06em; color: var(--muted);
+  display: flex; flex-wrap: wrap; gap: 0.6em; align-items: center;
+}
+.pc .entry .tag {
+  text-transform: uppercase; letter-spacing: 0.1em; font-weight: 700; font-size: 0.95em;
+}
+.pc .entry[data-kind="simulation"] .tag { color: var(--teal); }
+.pc .entry[data-kind="analysis"] .tag   { color: var(--space-accent-2); }
+.pc .entry[data-kind="fix"] .tag        { color: var(--amber); }
+.pc .entry[data-kind="decision"] .tag   { color: var(--c2); }
+.pc .entry[data-kind="writing"] .tag    { color: var(--muted); }
+.pc .entry[data-kind="withdrawn"] .tag  { color: var(--red); }
+.pc .entry h3 { margin: 0.25em 0 0.35em; font-size: 0.98em; }
+.pc .entry p, .pc .entry li { font-size: 0.88em; }
+.pc .entry ul { margin: 0.3em 0 0.5em 1.2em; padding: 0; }
+.pc .entry p { margin: 0.35em 0; }
+.pc .phd-log--compact .entry ul, .pc .phd-log--compact .entry p + p { display: none; }
+
+.pc .legend-kinds { display: flex; flex-wrap: wrap; gap: 0.4em 1em; font-size: 0.78em; color: var(--muted); }
+.pc .legend-kinds i { display: inline-block; width: 0.7em; height: 0.7em; border-radius: 2px; margin-right: 0.35em; vertical-align: -0.05em; }
+
+/* ---------- checklists ---------- */
+.pc ul.check { list-style: none; padding: 0; margin: 0.6em 0; }
+.pc ul.check li { padding: 0.35em 0 0.35em 1.7em; position: relative; font-size: 0.9em; border-bottom: 1px dashed var(--line); }
+.pc ul.check li::before { position: absolute; left: 0.1em; top: 0.3em; font-family: var(--mono); font-weight: 700; }
+.pc ul.check li.y::before { content: "✓"; color: var(--c2); }
+.pc ul.check li.n::before { content: "○"; color: var(--amber); }
+.pc ul.check li.x::before { content: "✕"; color: var(--red); }
+
+.pc .fig img { width: 100%; height: auto; display: block; border-radius: 6px; background: #fff; }
+.pc .lockline { font-size: 0.75em; color: var(--muted); margin-top: 0.8em; }
