@@ -1,5 +1,5 @@
 ---
-title: "Research notebook: journal paper III"
+title: "Research notebook: work in progress"
 permalink: /phd/paper-3/
 layout: single
 author_profile: true
