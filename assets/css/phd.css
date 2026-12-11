@@ -18,6 +18,11 @@
 .pc .phd-nav a.on { background: var(--space-accent); border-color: var(--space-accent); color: #fff; }
 .pc .phd-foot { margin-top: 2.4em; padding-top: 1em; border-top: 1px solid var(--line); }
 .pc .phd-foot .phd-nav { border: 0; margin: 0; padding: 0; }
+/* second row on the experiments hub and its sub-pages */
+.pc .phd-nav:has(+ .phd-nav--sub) { border-bottom: 0; padding-bottom: 0.35em; margin-bottom: 0; }
+.pc .phd-nav--sub { padding-top: 0.35em; border-top: 1px dashed var(--line); }
+.pc .phd-nav--sub a { font-size: 0.7em; background: transparent; }
+.pc .phd-foot .phd-nav--sub { margin-top: 0.5em; padding-top: 0.5em; }
 
 /* ---------- page header ---------- */
 .pc .phd-kicker {
