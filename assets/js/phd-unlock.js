@@ -51,12 +51,22 @@
     }
   }
 
+  // GoatCounter event: this notebook page was opened (not just its password box seen).
+  // The counter script loads async, so wait for it briefly; no counter, nothing sent.
+  function countUnlock(tries) {
+    tries = tries || 0;
+    var gc = window.goatcounter;
+    if (gc && gc.count) { gc.count({ path: "unlocked: " + location.pathname, title: document.title, event: true }); return; }
+    if (tries < 20) setTimeout(function () { countUnlock(tries + 1); }, 250);
+  }
+
   async function attempt(pw, quiet) {
     btn.disabled = true; btn.textContent = "Decrypting…"; err.textContent = "";
     try {
       var p = await unlock(pw);
       try { sessionStorage.setItem(KEY, pw); } catch (e) { /* storage blocked: fine */ }
       show(p);
+      countUnlock();
     } catch (e) {
       try { sessionStorage.removeItem(KEY); } catch (x) { /* ignore */ }
       btn.disabled = false; btn.textContent = "Open";
